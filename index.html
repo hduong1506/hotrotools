@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17130b">
+  <title>Study Desk — Trợ lý học tập</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand-mark">SD</div>
+        <div class="hero-actions"><button class="icon-btn" id="minimize" aria-label="Thu gọn">−</button><button class="icon-btn" id="close" aria-label="Đóng bảng">×</button></div>
+      </div>
+      <p class="eyebrow">STUDY • ORGANIZE • IMPROVE</p>
+      <h1>STUDY <span>DESK</span></h1>
+      <p class="hero-sub">Không làm thay — giúp bạn hiểu và tự giải.</p>
+    </header>
+
+    <section class="panel setting-row">
+      <div class="feature-icon">✦</div>
+      <div class="grow"><h2>Chế độ học tập</h2><p>Gợi ý từng bước, không tự chọn hay nộp đáp án.</p></div>
+      <span class="status-pill">ĐANG BẬT</span>
+    </section>
+
+    <section class="panel">
+      <div class="section-title"><span class="feature-icon">⌕</span><div><h2>Phân tích nội dung</h2><p>Dán câu hỏi hoặc nội dung phiếu học tập của bạn.</p></div></div>
+      <label for="question">Nội dung cần học</label>
+      <textarea id="question" rows="5" placeholder="Nhập đề bài, câu hỏi, đoạn văn hoặc nội dung ghi chú..."></textarea>
+      <div class="toolbar"><button class="btn secondary" id="clear">Xóa nội dung</button><button class="btn primary" id="analyze">Tạo hướng dẫn học</button></div>
+      <div id="result" class="result" aria-live="polite"><p class="muted">Hướng dẫn sẽ xuất hiện tại đây.</p></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-title"><span class="feature-icon">▤</span><div><h2>Ghi chú video & phiếu</h2><p>Lưu ý chính, mốc thời gian và câu hỏi cần xem lại.</p></div></div>
+      <div class="grid-two">
+        <div><label for="sourceTitle">Tên nguồn</label><input id="sourceTitle" placeholder="Ví dụ: Bài 3 — Hàm số"></div>
+        <div><label for="videoTime">Mốc thời gian</label><input id="videoTime" placeholder="Ví dụ: 02:35"></div>
+      </div>
+      <label for="notes">Ghi chú</label>
+      <textarea id="notes" rows="3" placeholder="Ghi lại kiến thức, công thức, phần chưa hiểu..."></textarea>
+      <button class="btn primary full" id="saveNote">Lưu ghi chú</button>
+      <div id="notesList" class="notes-list"></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-title"><span class="feature-icon">✓</span><div><h2>Tự kiểm tra</h2><p>Tự nhập câu hỏi và đáp án để luyện tập.</p></div></div>
+      <label for="flashQuestion">Câu hỏi</label><input id="flashQuestion" placeholder="Nhập câu hỏi ôn tập">
+      <label for="flashAnswer">Đáp án / lời giải của bạn</label><textarea id="flashAnswer" rows="2" placeholder="Tự trả lời trước khi xem lại..."></textarea>
+      <button class="btn secondary full" id="saveFlash">Lưu thẻ ôn tập</button>
+      <div id="flashList" class="notes-list"></div>
+    </section>
+
+    <footer><span>STUDY DESK</span><span>Dữ liệu được lưu trên trình duyệt này.</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
